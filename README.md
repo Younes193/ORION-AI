@@ -1,7 +1,3 @@
-# 🚀 Mystery Town – ORION AI
-
-Bienvenue sur **Mystery Town**, mon site personnel où je présente mes projets, mes créations et mon univers numérique.
-
 ## 🤖 ORION AI
 
 ORION AI est un projet d'intelligence artificielle avec une interface moderne et futuriste.
@@ -24,7 +20,7 @@ ORION AI est un projet d'intelligence artificielle avec une interface moderne et
 
 ## 🌐 Site web
 
-[Visiter Mystery Town](https://younes193.github.io/mystery-town/lib/html/home.html)
+[Visiter Mystery Town]([https://younes193.github.io/mystery-town/lib/html/home.html](https://younes193.github.io/mystery-town/))
 
 ## 👨‍💻 Auteur
 
