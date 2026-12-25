@@ -24,7 +24,6 @@ body {
     align-items: center;
 }
 
-/* CONTAINER */
 
 .login-container {
     width: 100%;
@@ -33,7 +32,6 @@ body {
     text-align: center;
 }
 
-/* LOGO */
 
 .logo img {
     width: 170px;
@@ -43,7 +41,6 @@ body {
     filter: drop-shadow(0 0 15px #00cfff);
 }
 
-/* LOGIN BOX */
 
 .login-box {
     padding: 40px 30px;
@@ -60,7 +57,6 @@ body {
         0 0 50px rgba(255, 130, 30, 0.08);
 }
 
-/* TITRES */
 
 .login-box h1 {
     color: white;
@@ -73,7 +69,6 @@ body {
     margin-bottom: 30px;
 }
 
-/* INPUTS */
 
 .login-box input {
     width: 100%;
@@ -100,7 +95,6 @@ body {
     box-shadow: 0 0 12px rgba(0, 217, 255, 0.4);
 }
 
-/* BOUTON */
 
 .login-box button {
     width: 100%;
@@ -130,25 +124,8 @@ body {
     box-shadow: 0 0 25px rgba(0, 200, 255, 0.5);
 }
 
-/* INSCRIPTION */
 
-.register {
-    color: #a9c5e8;
-    margin-top: 25px;
-    font-size: 14px;
-}
 
-.register a {
-    color: #ff922e;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.register a:hover {
-    color: #00d9ff;
-}
-
-/* MOBILE */
 
 @media (max-width: 480px) {
     .login-container {
