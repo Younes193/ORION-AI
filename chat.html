@@ -3,9 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>orion.ai</title>
+    <link rel="stylesheet" href="./lib/css/chat.css">
+    <link rel="icon" href="./src/logo.png" type="image/png">
 </head>
 <body>
     
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orion.ai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <div class="app">
+
+        <aside class="sidebar">
+             <div class="sidebar-logo">
+        <img src="src/logo.png" alt="Orion Logo">
+    </div>
+
+            <button class="side-btn active">⌂</button>
+            <button class="side-btn" id="newChat">＋</button>
+            <button class="side-btn">◷</button>
+
+            <div class="spacer"></div>
+
+            <button class="side-btn">⚙</button>
+            <button class="side-btn">◉</button>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <div class="brand">orion<span>.ai</span></div>
+
+                <button class="top-btn" id="clearChat">
+                    Effacer
+                </button>
+            </header>
+
+            <!-- FENETRE CHAT -->
+            <section class="chat">
+
+                <div class="chat-header">
+                    <div class="chat-info">
+                        <div class="orb"></div>
+                        <div>
+                            <strong>Orion Assistant</strong>
+                            <small>Votre assistant intelligent</small>
+                        </div>
+                    </div>
+
+                    <div class="status">● En ligne</div>
+                </div>
+
+                <!-- MESSAGES -->
+                <div class="messages" id="messages">
+
+                    <div class="welcome" id="welcome">
+                        <div class="big-orb"></div>
+
+                        <h1>Que puis-je faire pour vous ?</h1>
+
+                        <p>
+                            Posez une question, partagez une idée
+                            ou commencez une conversation avec Orion.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- BARRE DE SAISIE -->
+                <div class="composer-wrap">
+
+                    <form class="composer" id="chatForm">
+
+                        <button type="button" class="attach">＋</button>
+
+                        <textarea
+                            id="prompt"
+                            placeholder="Écrivez votre message à Orion..."
+                            rows="1"
+                        ></textarea>
+
+                        <button class="send" type="submit">➤</button>
+
+                    </form>
+
+                    <p class="hint">
+                        Orion peut faire des erreurs.
+                        Vérifiez les informations importantes.
+                    </p>
+
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="./lib/script/script.js"></script>
+</body>
+</html>
+
 </body>
 </html>

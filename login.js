@@ -16,6 +16,15 @@ form.addEventListener("submit", function(e) {
         button.disabled = true;
 
         setTimeout(() => {
+            window.location.href = "test.html";
+        }, 500);
+
+    } else if (username === "orion" && password === "ai") {
+
+        button.textContent = "Connexion...";
+        button.disabled = true;
+
+        setTimeout(() => {
             window.location.href = "chat.html";
         }, 500);
 
