@@ -16,7 +16,7 @@ form.addEventListener("submit", function(e) {
         button.disabled = true;
 
         setTimeout(() => {
-<<<<<<< HEAD
+ HEAD
             window.location.href = "test.html";
         }, 500);
 
@@ -26,8 +26,8 @@ form.addEventListener("submit", function(e) {
         button.disabled = true;
 
         setTimeout(() => {
-=======
->>>>>>> e3cd08d13eb7721c8f1966744012f887021f0f2a
+
+ 
             window.location.href = "chat.html";
         }, 500);
 
